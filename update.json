@@ -1,4 +1,4 @@
 {
-  "release": "{\"version\":\"0.5.0\",\"url\":\"https://raw.githubusercontent.com/NXQCodeDao/nxqviewer/main/ban/NXQViewer-0.5.0.exe\",\"size\":30579712,\"sha256\":\"1b5870b85064c4b652311adeba4fe4e4815eec573267bb4d279716fd3860110e\"}",
-  "signature": "2b9dc1e7cd7dfe4a655a57f1e40c2d4b3b86960cfe2f891e8dda438647da5557c809eef5a37901530bd03cb1fce1ba09682ed36ad5377b105ef51a39f756f503"
+  "release": "{\"version\":\"0.6.0\",\"url\":\"https://raw.githubusercontent.com/NXQCodeDao/nxqviewer/main/ban/NXQViewer-0.6.0.exe\",\"size\":30609408,\"sha256\":\"8e1397c4b849360b8b470e4c3376d71355be0f973978805a39809ab7262d2856\"}",
+  "signature": "01e92297041a35d16f12a40bc532f2c6d9c36592ec25f15225ba4d1cd16b9ba45f1c41273a3ef0c06a4cd3573fd2d5c9b7f885960e683bb9fec2207feb2b8e03"
 }
